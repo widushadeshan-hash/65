@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Clothing Test Page</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f3f4f6;
+      color: #1f2937;
+      padding: 28px 16px;
+    }
+
+    .page {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    header h1 {
+      font-size: 24px;
+      margin-bottom: 4px;
+    }
+
+    header p {
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+    .summary {
+      font-size: 13px;
+      background: #eef2ff;
+      color: #3730a3;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 18px;
+    }
+
+    .item-card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    .thumb {
+      height: 110px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px;
+      color: #ffffff;
+      font-weight: bold;
+    }
+
+    .thumb-1 { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+    .thumb-2 { background: linear-gradient(135deg, #0f766e, #115e59); }
+    .thumb-3 { background: linear-gradient(135deg, #b45309, #92400e); }
+    .thumb-4 { background: linear-gradient(135deg, #be185d, #9d174d); }
+    .thumb-5 { background: linear-gradient(135deg, #374151, #111827); }
+    .thumb-6 { background: linear-gradient(135deg, #4f46e5, #3730a3); }
+
+    .item-code {
+      font-size: 12px;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+
+    .item-body {
+      padding: 16px;
+    }
+
+    .item-body h2 {
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+
+    .item-body p {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #4b5563;
+      margin-bottom: 12px;
+    }
+
+    .tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .tag {
+      font-size: 11.5px;
+      background: #f3f4f6;
+      color: #374151;
+      padding: 3px 8px;
+      border-radius: 5px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .item-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid #f0f0f0;
+      padding-top: 10px;
+      font-size: 13px;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #111827;
+      font-size: 15px;
+    }
+
+    .stock {
+      color: #15803d;
+      font-size: 12px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 12.5px;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <h1>ඇඳුම් Test Catalog</h1>
+        <p>Testing සඳහා සකස් කළ සරල single-page HTML + CSS ඇඳුම් list එක.</p>
+      </div>
+      <div class="summary">Items: 6 • HTML + CSS Only</div>
+    </header>
+
+    <main class="products-grid">
+      <article class="item-card">
+        <div class="thumb thumb-1">
+          <span>COTTON T-SHIRT</span>
+          <span class="item-code">#CL-101</span>
+        </div>
+        <div class="item-body">
+          <h2>Classic Crew Neck T-Shirt</h2>
+          <p>දිනපතා ඇඳීමට ගැළපෙන සැහැල්ලු cotton t-shirt එකක්. Testing layout සඳහා.</p>
+          <div class="tags">
+            <span class="tag">S</span>
+            <span class="tag">M</span>
+            <span class="tag">L</span>
+            <span class="tag">Blue</span>
+          </div>
+          <div class="item-footer">
+            <span class="price">Rs. 1,850</span>
+            <span class="stock">In Stock</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="item-card">
+        <div class="thumb thumb-2">
+          <span>LINEN SHIRT</span>
+          <span class="item-code">#CL-102</span>
+        </div>
+        <div class="item-body">
+          <h2>Casual Linen Shirt</h2>
+          <p>උණුසුම් කාලගුණයට සුදුසු breathable linen shirt එකක්. Text wrapping test කිරීමට.</p>
+          <div class="tags">
+            <span class="tag">M</span>
+            <span class="tag">L</span>
+            <span class="tag">XL</span>
+            <span class="tag">Teal</span>
+          </div>
+          <div class="item-footer">
+            <span class="price">Rs. 3,200</span>
+            <span class="stock">In Stock</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="item-card">
+        <div class="thumb thumb-3">
+          <span>CHINO TROUSERS</span>
+          <span class="item-code">#CL-103</span>
+        </div>
+        <div class="item-body">
+          <h2>Slim Fit Chino Pants</h2>
+          <p>Office හෝ casual ගමන් සඳහා ගැළපෙන stretchable chinos. Grid spacing test එකට.</p>
+          <div class="tags">
+            <span class="tag">30</span>
+            <span class="tag">32</span>
+            <span class="tag">34</span>
+            <span class="tag">Tan</span>
+          </div>
+          <div class="item-footer">
+            <span class="price">Rs. 4,500</span>
+            <span class="stock">Low Stock</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="item-card">
+        <div class="thumb thumb-4">
+          <span>SUMMER DRESS</span>
+          <span class="item-code">#CL-104</span>
+        </div>
+        <div class="item-body">
+          <h2>A-Line Midi Dress</h2>
+          <p>සැහැල්ලු fabric එකකින් නිමැවුණු midi dress එකක්. Card height balance බැලීමට.</p>
+          <div class="tags">
+            <span class="tag">XS</span>
+            <span class="tag">S</span>
+            <span class="tag">M</span>
+            <span class="tag">Rose</span>
+          </div>
+          <div class="item-footer">
+            <span class="price">Rs. 3,900</span>
+            <span class="stock">In Stock</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="item-card">
+        <div class="thumb thumb-5">
+          <span>ZIP HOODIE</span>
+          <span class="item-code">#CL-105</span>
+        </div>
+        <div class="item-body">
+          <h2>Fleece Zip Hoodie</h2>
+          <p>සීතල වේලාවන්ට ගැළපෙන fleece hoodie එකක්. Dark color block test එක සඳහා.</p>
+          <div class="tags">
+            <span class="tag">M</span>
+            <span class="tag">L</span>
+            <span class="tag">XL</span>
+            <span class="tag">Charcoal</span>
+          </div>
+          <div class="item-footer">
+            <span class="price">Rs. 4,800</span>
+            <span class="stock">In Stock</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="item-card">
+        <div class="thumb thumb-6">
+          <span>POLO SHIRT</span>
+          <span class="item-code">#CL-106</span>
+        </div>
+        <div class="item-body">
+          <h2>Pique Collar Polo</h2>
+          <p>Smart-casual look එකක් දෙන pique polo shirt එකක්. Final row alignment test එකට.</p>
+          <div class="tags">
+            <span class="tag">S</span>
+            <span class="tag">M</span>
+            <span class="tag">L</span>
+            <span class="tag">Indigo</span>
+          </div>
+          <div class="item-footer">
+            <span class="price">Rs. 2,450</span>
+            <span class="stock">In Stock</span>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      Simple Single-Page Clothing Test HTML &amp; CSS
+    </footer>
+  </div>
+</body>
+<script
+  src="https://test-complaints.onrender.com/chatbot/app.js"
+  data-api-base="https://test-complaints.onrender.com"
+  data-client-id="CLT-9452"
+  data-client-key="zk_b8dc8c8660fa0113f41b9f64"
+  data-store-name="Test Bot"
+  defer
+></script>
+
+</html>
